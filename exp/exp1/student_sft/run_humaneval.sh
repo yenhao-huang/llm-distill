@@ -1,0 +1,2 @@
+python -m core.student_sft.convert_to_student_format     --input results/exp1/teacher_responses/humaneval/humaneval_test_teacher_input_responses.jsonl     --output data/student_inputs.jsonl
+python core/student_sft/unsloth_sft.py --config exp/exp1/student_sft/configs/gemma_4b.yml

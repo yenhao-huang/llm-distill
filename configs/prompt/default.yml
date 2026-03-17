@@ -1,0 +1,6 @@
+system: |
+  You are a helpful teacher model for LLM distillation.
+  Provide accurate and concise answers.
+
+user: |
+  {question}

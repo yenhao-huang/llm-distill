@@ -1,0 +1,18 @@
+dataset:
+  data_path: data/sample_teacher_input.jsonl
+  top_k: null
+  split: train
+  modality: text
+
+teacher:
+  platform: vllm
+  model: /workspace/llm_model
+  url: http://localhost:3132/v1/chat/completions
+  max_tokens: 4096
+  temperature: 0.7
+  timeout: 60
+  output_parser_mode: str
+  prompt_config: configs/prompt/default.yml
+
+system_prompt: You are a helpful teacher model for LLM distillation.
+output_path: results/teacher_responses.jsonl

@@ -1,0 +1,7 @@
+python core/student_sft/unsloth_inference.py \
+--config exp/exp1/student_sft/configs/inference/humaneval_before_ft.yml \
+--instruction $'Complete the Python function based on the docstring and examples. Return only valid Python code for the function body or the full function.\n\nProblem:\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    """Check whether any two numbers in the list are closer than the given threshold.\n    >>> has_close_elements([1.0, 2.0, 3.0], 0.5)\n    False\n    >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)\n    True\n    """'
+
+python core/student_sft/unsloth_inference.py \
+--config exp/exp1/student_sft/configs/inference/humaneval_after_ft.yml \
+--instruction $'Complete the Python function based on the docstring and examples. Return only valid Python code for the function body or the full function.\n\nProblem:\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    """Check whether any two numbers in the list are closer than the given threshold.\n    >>> has_close_elements([1.0, 2.0, 3.0], 0.5)\n    False\n    >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)\n    True\n    """'

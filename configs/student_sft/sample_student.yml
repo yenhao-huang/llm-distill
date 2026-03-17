@@ -1,0 +1,32 @@
+dataset:
+  train_path: data/student_inputs.jsonl
+  top_k: null  # optional, load only the first k train samples
+  eval_path: null  # optional
+
+model:
+  model_name: /tmp2/share_data/google-gemma-3-4b-it/
+  mode: text  # text or vision
+  max_seq_length: 4096
+  load_in_4bit: true
+  load_in_8bit: false
+  full_finetuning: false
+  chat_template_name: gemma-3  # optional, e.g. gemma-3, llama-3, qwen-2.5
+  # LoRA
+  r: 8
+  lora_alpha: 8
+  lora_dropout: 0.0
+
+sft:
+  output_dir: outputs/student_run1
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  warmup_steps: 5
+  max_steps: -1  # -1 to use num_train_epochs instead
+  num_train_epochs: 5
+  learning_rate: 2e-4
+  logging_steps: 1
+  optim: adamw_8bit
+  weight_decay: 0.001
+  lr_scheduler_type: linear
+  seed: 3407
+  report_to: none  # none, wandb, tensorboard

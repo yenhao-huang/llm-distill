@@ -1,0 +1,12 @@
+model:
+  model_name: /tmp2/share_data/google-gemma-3-4b-it/
+  mode: text  # text or vision
+  max_seq_length: 4096
+  load_in_4bit: false
+  load_in_8bit: false
+  full_finetuning: false
+  chat_template_name: gemma-3  # optional, e.g. gemma-3, llama-3, qwen-2.5
+  # LoRA
+  r: 8
+  lora_alpha: 8
+  lora_dropout: 0.0

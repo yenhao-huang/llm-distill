@@ -1,0 +1,16 @@
+# auto-generated for tw-instruct-500k / tw_instruct_500k_teacher_input
+dataset:
+  data_path: /mnt/share_data_78/howard/data/tw-instruct-500k/teacher_input/tw_instruct_500k_teacher_input.jsonl
+  top_k: 100000
+
+teacher:
+  platform: vllm
+  model: /workspace/llm_model
+  url: http://localhost:3182/v1/chat/completions
+  max_tokens: 4096
+  temperature: 0.7
+  timeout: 300
+  output_parser_mode: str
+  prompt_config: configs/prompt/default.yml
+
+output_path: results/exp1/teacher_responses/tw-instruct-500k/tw_instruct_500k_teacher_input_responses.jsonl
